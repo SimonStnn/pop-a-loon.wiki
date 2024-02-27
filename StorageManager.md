@@ -1,5 +1,3 @@
-# Storage manager
-
 The storage manager is a class that is responsible for managing the storage of the extension. Everything stored to the chrome.storage API is done through this class.
 
 ## UML class diagram
