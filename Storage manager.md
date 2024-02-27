@@ -7,8 +7,8 @@ classDiagram
 
 class StorageManager{
     -SyncStorageArea _storage
-    +get(key: storageKey): Promise<any>
-    +set(key: storageKey, value: any): Promise<void>
+    +get(key: storageKey): Promise~any~
+    +set(key: storageKey, value: any): Promise~void~
 }
 ```
 
