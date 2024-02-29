@@ -6,13 +6,13 @@ This class represents a balloon that is dislpayed on the screen.
 classDiagram
 
 class Baloon {
-    -element: HTMLElement
-    -duration: number
-    -popSound: HTMLAudioElement
+    -element HTMLElement
+    -duration number
+    -popSound HTMLAudioElement
 
-    +isRising(): boolean
-    +rise(): void
-    +remove(): void
-    +pop(): Promise~void~
+    +isRising() boolean
+    +rise() void
+    +remove() void
+    +pop() Promise~void~
 }
 ```
