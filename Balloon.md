@@ -16,3 +16,29 @@ class Baloon {
     +pop() Promise~void~
 }
 ```
+
+## Methods
+
+### `isRising(): boolean`
+
+Returns `true` if the balloon is rising, `false` otherwise.
+
+### `rise(): void`
+
+Makes the balloon rise. If the balloon is already rising, this method does nothing.
+
+### `remove(): void`
+
+Removes the balloon from the screen.
+
+> [!TIP]
+> This should be called when the user didn't click the balloon.
+
+### `pop(): Promise<void>`
+
+Pops the balloon and calls the `remove` method. Also will play the pop sound.
+
+This will also increment the balloon count by 1.
+
+> [!TIP]
+> This should be called when the user clicks the balloon.
