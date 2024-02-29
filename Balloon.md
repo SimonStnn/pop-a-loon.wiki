@@ -6,7 +6,7 @@ This class represents a balloon that is dislpayed on the screen.
 classDiagram
 
 class Baloon {
-    -element HTMLElement
+    -element HTMLDivElement
     -duration number
     -popSound HTMLAudioElement
 
