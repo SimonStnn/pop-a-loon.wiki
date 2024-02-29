@@ -36,7 +36,7 @@ Removes the balloon from the screen.
 
 ### `pop(): Promise<void>`
 
-Pops the balloon and calls the `remove` method. Also will play the pop sound.
+Pops the balloon and calls the [`remove`](#remove-void) method. Also will play the pop sound.
 
 This will also increment the balloon count by 1.
 
