@@ -17,6 +17,20 @@ class Baloon {
 }
 ```
 
+## Constructor
+
+### `Balloon()`
+
+Creates a new balloon and appends it to the balloon container.
+
+## Attributes
+
+The balloon has no public attributes.
+
+## Properties
+
+The balloon has no public properties.
+
 ## Methods
 
 ### `isRising(): boolean`
