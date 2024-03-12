@@ -24,7 +24,7 @@ erDiagram
 
     USER ||--|| MAXSTREAK : "has"
     MAXSTREAK {
-        ObjectId *_id PK
+        ObjectId *_id PK, FK
         int *streak
         Date *updatedAt
     }
