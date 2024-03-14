@@ -11,8 +11,8 @@ erDiagram
         string *username "default: 'user'"
         string *email
         string *password
-        Date *createdAt
-        Date *updatedAt
+        Date *createdAt "default: Date.now, immutabe"
+        Date *updatedAt "default: Date.now"
     }
 
     USER ||--|| COUNT : "has"
