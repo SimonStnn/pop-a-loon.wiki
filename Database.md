@@ -18,14 +18,14 @@ erDiagram
     USER ||--|| COUNT : "has"
     COUNT {
         ObjectId *_id PK, FK
-        int *count "count > 0"
-        Date *updatedAt
+        int *count "default: 0, count > 0"
+        Date *updatedAt "default: Date.now"
     }
 
     USER ||--|| MAXSTREAK : "has"
     MAXSTREAK {
         ObjectId *_id PK, FK
-        int *streak "streak > 0"
-        Date *updatedAt
+        int *streak "default: 0, streak > 0"
+        Date *updatedAt "default: Date.now"
     }
 ```
